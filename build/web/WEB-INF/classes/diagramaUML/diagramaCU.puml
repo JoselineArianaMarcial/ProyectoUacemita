@@ -1,0 +1,40 @@
+@startuml
+left to right direction
+actor "Alumno" as alumno
+actor "Administrador" as admin
+
+rectangle "UacemitaEventos" {
+  
+  (Registrarse) as registrarse #pink
+  (Iniciar sesión) as login #pink
+  (Consultar eventos) as consultar #pink
+  (Inscribirse en evento) as inscribir #pink
+  (Consultar detalles de evento) as detalles #pink
+  (Eliminar asistenica) as asistencia #pink
+  
+  (Crear evento) as crear #pink
+  
+  (Eliminar evento) as eliminar #pink
+  (Consultar inscritos) as inscritos #pink
+   (Eliminar Alumno del curso) as eliminar #pink
+  (Ver informacion del alumno) as eliminar #pink
+}
+
+' Relaciones Alumno
+alumno --> registrarse
+alumno --> login
+alumno --> consultar
+alumno --> inscribir
+alumno --> detalles
+alumno --> asistencia
+
+' Relaciones Administrador
+admin --> login
+admin --> crear
+admin --> eliminar
+admin --> inscritos
+
+
+
+
+@enduml
